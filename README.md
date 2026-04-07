@@ -20,8 +20,21 @@ Empirically, MR-ALIGN improves accuracy and truthfulness across multiple factual
 - [ ] Release full training and evaluation code.
 - [ ] Publish configuration files, data preparation scripts, and reproducibility notes.
 - [ ] Release model checkpoints or training logs (if applicable).
-- [ ] Add BibTeX and citation details after camera-ready metadata is finalized.
 
-## 🧭 Acknowledgements
+
+## 📚 Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{wang2025mr,
+  title={MR-Align: Meta-Reasoning Informed Factuality Alignment for Large Reasoning Models},
+  author={Wang, Xinming and Xu, Jian and Yu, Bin and Lian, Sheng and Yi, Hongzhu and Chen, Yi and Zhu, Yingjian and Wang, Boran and Yang, Hongming and Hu, Han and others},
+  journal={arXiv preprint arXiv:2510.24794},
+  year={2025}
+}
+```
+
+## Acknowledgements
 
 Implementation details and dependencies will be documented as the codebase is open-sourced. We thank the authors of open frameworks and datasets that make reproducible alignment research possible.
