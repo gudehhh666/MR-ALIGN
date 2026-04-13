@@ -2,6 +2,8 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2510.24794-b31b1b.svg)](https://arxiv.org/abs/2510.24794)
 [![GitHub Stars](https://img.shields.io/github/stars/gudehhh666/MR-ALIGN?style=social)](https://github.com/gudehhh666/MR-ALIGN/stargazers)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/Eincasia/MR-ALIGN-data)
+
 
 **[ACL 2026 Findings]** Official repository for *MR-Align: Meta-Reasoning Informed Factuality Alignment for Large Reasoning Models*.
 
@@ -59,17 +61,10 @@ pip install -e LLaMA-Factory/
 
 ```bash
 # TODO: replace with actual repo id after upload
-huggingface-cli download your-org/mr-align-data --local-dir data/
+huggingface-cli download Eincasia/MR-ALIGN-data --local-dir data/
 ```
 
-### Upload your own data
 
-```bash
-python scripts/upload_to_hf.py \
-  --repo_id your-org/mr-align-data \
-  --data_dir /path/to/local/data \
-  --token $HF_TOKEN
-```
 
 ### Expected data layout
 
@@ -93,7 +88,7 @@ python data_processing/single_label_converter.py \
   --input data/nq_open_train/*.json data/sciq_train/*.json
 ```
 
-### Relabeling with LLM voting
+### Relabeling with LLM voting(Optional)
 
 To refine labels using GPT + DeepSeek voting:
 
@@ -122,18 +117,6 @@ advantage = construct_space(
     data_flag="ALL_NO_OOD",
 )
 
-# Access transition advantages
-print(advantage.chosen_transfer.shape)    # (17, 17)
-print(advantage.rejected_transfer.shape)  # (17, 17)
-```
-
-### Visualize transition matrices
-
-```python
-from mr_align.visualization import plot_advantage_heatmap, plot_transition_matrices
-
-plot_transition_matrices(advantage, out_dir="figures/")
-plot_advantage_heatmap(advantage, out_dir="figures/")
 ```
 
 ## Training
