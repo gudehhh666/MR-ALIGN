@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML artifacts
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+checkpoint-*/
+checkpoints/
+saves/
+wandb/
+runs/
+
+# Data (uploaded to HuggingFace)
+data/
+*.sqlite
+
+# Secrets
+*.key
+
+# Analysis outputs
+*_results/
+reliability_out*/
+
+# Temp
+tmp/
+*.log
+
+# Plan docs (internal)
+docs/superpowers/
