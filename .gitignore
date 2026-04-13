@@ -34,6 +34,8 @@ saves/
 wandb/
 runs/
 
+vllm_sampling/
+
 # Data (uploaded to HuggingFace)
 data/
 *.sqlite

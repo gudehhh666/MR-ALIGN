@@ -53,7 +53,7 @@ if TYPE_CHECKING:
 
 
 import sys
-sys.path.append('/home/dataset-assist-0/einwang/workspace/acl_align/mr_align/adv_cal')
+sys.path.append('mr_align/adv_cal')
 
 import os
 
